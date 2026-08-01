@@ -1,17 +1,27 @@
 # Career Portfolio
 
-Public career profile for Nguyễn Quốc Hùng.
+Public professional portfolio for Nguyễn Quốc Hùng, a Software Engineer working across full-stack applications, mobile systems, and applied AI/ML.
 
-## What belongs here
+## Résumé
 
-- A sanitized resume suitable for public sharing.
-- Selected project case studies focused on problems, decisions, architecture, and outcomes.
-- Public demo links or screenshots when they are safe to share.
+[View the public résumé](./resume.md)
 
-## Privacy policy
+## Selected work
 
-Source code, credentials, customer data, private contact details, and confidential company material do not belong in this repository. Private projects are represented through curated case studies rather than public source links.
+- [AI Personal Finance](https://github.com/nqhung212/ai-personal-finance) — mobile finance, OCR, AI assistance, anomaly detection, and observability
+- [FastFood Platform](https://github.com/nqhung212/fastfood-platform) — React/Vite web client in a cross-platform ordering system
+- [Railway Track Fault Detection](https://github.com/nqhung212/railway-track-fault-detection) — ResNet50 and Kernel SVM image-classification study
+- [ZStyle Quality Engineering](https://github.com/nqhung212/zstyle-quality-engineering) — functional, security, end-to-end, and non-functional testing
+- [English–French Neural Translation](https://github.com/nqhung212/english-french-neural-translation) — BiLSTM/LSTM neural translation workflow
 
-## Related
+## Engineering interests
 
-- [Agent Engineering Kit](https://github.com/nqhung212/agent-engineering-kit)
+Maintainable application architecture · end-to-end product delivery · testable systems · AI-assisted engineering workflows · applied machine learning
+
+## Disclosure
+
+This repository contains recruiter-facing material and sanitized project case studies. Project implementations, credentials, environment configuration, and private contact information are not published.
+
+## Contact
+
+<kbd>Contact</kbd>
