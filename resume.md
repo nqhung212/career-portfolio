@@ -16,9 +16,7 @@ Software Engineer focused on full-stack products, mobile applications, and appli
 
 ## Selected projects
 
-### [HookCheck](https://github.com/nqh-labs/HookCheck)
-
-[Case study](https://github.com/nqhung212/career-portfolio/blob/main/projects/hookcheck.md)
+### [HookCheck](https://github.com/nqhung212/HookCheck)
 
 Built a webhook inspection service with original-byte capture, method/header/JSON checks, historical rule results, and a browser dashboard. Used PostgreSQL transactions for receipt persistence and quota accounting, with separate capture and management access.
 
