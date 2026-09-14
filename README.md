@@ -8,7 +8,7 @@ Public professional portfolio for Nguyễn Quốc Hùng, a Software Engineer wor
 
 ## Selected work
 
-- [HookCheck](projects/hookcheck.md) — webhook inspection, request validation, and transactional storage; local MVP implemented
+- [HookCheck](https://github.com/nqh-labs/HookCheck) ([case study](projects/hookcheck.md)) — webhook inspection, request validation, and transactional storage; local MVP implemented
 - [AI Personal Finance](https://github.com/nqhung212/ai-personal-finance) — mobile finance, OCR, AI assistance, anomaly detection, and observability
 - [FastFood Platform](https://github.com/nqhung212/fastfood-platform) — React/Vite web client in a cross-platform ordering system
 - [Railway Track Fault Detection](https://github.com/nqhung212/railway-track-fault-detection) — ResNet50 and Kernel SVM image-classification study
