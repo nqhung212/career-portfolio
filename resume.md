@@ -9,12 +9,20 @@ Software Engineer focused on full-stack products, mobile applications, and appli
 ## Technical skills
 
 - **Frontend and mobile:** React, Vite, React Native, Expo
-- **Backend:** Node.js, Express, NestJS, PHP
+- **Backend:** TypeScript, Node.js, Fastify, Express, NestJS, PHP
 - **Data:** PostgreSQL, MySQL, Supabase
 - **AI/ML:** Python, TensorFlow, PyTorch, scikit-learn, OpenCV, spaCy
-- **Engineering:** Docker, GitHub Actions, PHPUnit, Selenium, Prometheus, Grafana
+- **Engineering:** Docker, GitHub Actions, Playwright, PHPUnit, Selenium, Prometheus, Grafana
 
 ## Selected projects
+
+### [HookCheck](https://github.com/nqhung212/career-portfolio/blob/main/projects/hookcheck.md)
+
+Built a webhook inspection service with original-byte capture, method/header/JSON checks, historical rule results, and a browser dashboard. Used PostgreSQL transactions for receipt persistence and quota accounting, with separate capture and management access.
+
+Verified capture and lifecycle behavior with real HTTP, PostgreSQL, and browser checks; rehearsed backup restoration and rollback locally. Local MVP implemented; public deployment and user validation are pending.
+
+**Stack:** TypeScript, Node.js, Fastify, PostgreSQL, Nunjucks, Docker, Playwright.
 
 ### AI Personal Finance
 
@@ -40,6 +48,3 @@ Saigon University
 
 [GitHub profile](https://github.com/nqhung212) · [Career portfolio](https://github.com/nqhung212/career-portfolio)
 
-## Contact
-
-<kbd>Contact</kbd>
